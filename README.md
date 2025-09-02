@@ -17,3 +17,12 @@ git add .
 git commit -m "creacion del menu"
 
 git flow feature finish add-maquetacion-html
+
+git flow feature start add-estilos-css
+git add .
+git commit -m "integrando tailwin"
+
+git add .
+git commit -m "iagregando estilos"
+
+git flow feature finish add-estilos-css
